@@ -1,5 +1,5 @@
-package org.example.strategy.space;
+package org.example.strategy.metric;
 
 public interface Metric<T> {
-    Double measure(T first, T second);
+    Double measure(T x, T y);
 }

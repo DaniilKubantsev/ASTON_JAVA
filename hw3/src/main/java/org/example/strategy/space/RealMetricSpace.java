@@ -2,14 +2,15 @@ package org.example.strategy.space;
 
 import org.example.strategy.metric.Metric;
 
-public class MetricSpace<T> {
-    private final Metric<T> metric;
+public class RealMetricSpace implements MetricSpace<Double> {
+    private final Metric<Double> metric;
 
-    protected MetricSpace(Metric<T> metric) {
+    public RealMetricSpace(Metric<Double> metric) {
         this.metric = metric;
     }
 
-    public double getDistance(T x, T y) {
+    @Override
+    public double getDistance(Double x, Double y) {
         return metric.measure(x, y);
     }
 }

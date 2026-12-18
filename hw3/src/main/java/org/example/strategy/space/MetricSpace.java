@@ -1,4 +1,7 @@
 package org.example.strategy.space;
 
-public interface MetricSpace {
+import org.example.strategy.metric.Metric;
+
+public interface MetricSpace<T> {
+    double getDistance(T x, T y);
 }
